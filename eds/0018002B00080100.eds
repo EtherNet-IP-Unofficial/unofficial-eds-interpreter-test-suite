@@ -4,9 +4,9 @@ $ EZ-EDS Version 3.38.20251024 Generated Electronic Data Sheet
         DescText = "Unofficial EDS Interpreter Test: Param DINT";
         CreateDate = 11-10-2025;
         CreateTime = 12:06:37;
-        ModDate = 11-10-2025;
-        ModTime = 12:10:13;
-        Revision = 1.0;
+        ModDate = 12-22-2026;
+        ModTime = 13:30:21;
+        Revision = 1.1;
         1_IOC_Details_License = 0x9BA6D199;
 
 [Device]
@@ -75,4 +75,16 @@ $ EZ-EDS Version 3.38.20251024 Generated Electronic Data Sheet
                 ,,,,                    $ mult, div, base, offset scaling
                 ,,,,                    $ mult, div, base, offset links
                 ;                       $ decimal places
-
+        Param5 =
+                0,                      $ reserved, shall equal 0
+                4,"20 0F 24 05",        $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC4,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "DINT 5",               $ name
+                "Unit 5",               $ units
+                "Range -2147483648 to 2147483647, default 5",    $ help string
+                0x80000000,0x7FFFFFFF,0x5,    $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places

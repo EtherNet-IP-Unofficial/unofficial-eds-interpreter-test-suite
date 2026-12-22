@@ -179,6 +179,7 @@ Verifies that:
 - Negative values are displayed with the correct sign.
 - The data type is shown as SINT with a data size of 1 byte.
 - The parameter name, units, and help string are displayed as defined in the EDS.
+- Different types of representation for minimum, maximum and default values (decimal and hexadecimal)
 
 ---
 
@@ -202,6 +203,7 @@ Verifies that:
 - Negative values are displayed with the correct sign.
 - The data type is shown as INT with a data size of 2 bytes.
 - The parameter name, units, and help string are displayed as defined in the EDS.
+- Different types of representation for minimum, maximum and default values (decimal and hexadecimal)
 
 ---
 
@@ -225,6 +227,7 @@ Verifies that:
 - Negative values are displayed with the correct sign.
 - The data type is shown as DINT with a data size of 4 bytes.
 - The parameter name, units, and help string are displayed as defined in the EDS.
+- Different types of representation for minimum, maximum and default values (decimal and hexadecimal)
 
 ---
 
